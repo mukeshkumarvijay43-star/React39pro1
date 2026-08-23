@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef5f9;
+  color: #333;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+header {
+  background-color: #1d3557;
+  color: white;
+
+  text-align: center;
+
+  padding: 35px 20px;
+}
+
+header h1 {
+  margin: 0;
+
+  font-size: 32px;
+}
+
+header p {
+  margin-bottom: 0;
+
+  font-size: 16px;
+}
+
+/* Main */
+
+main {
+  width: 90%;
+
+  max-width: 900px;
+
+  margin: 35px auto;
+}
+
+/* Sections */
+
+section {
+  margin-bottom: 25px;
+}
+
+section > h2 {
+  color: #1d3557;
+}
+
+/* User Summary */
+
+.user-summary {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  border: 1px solid #d8e0e6;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.user-summary p {
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+/* Cards */
+
+.card {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  border: 1px solid #d8e0e6;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  color: #1d3557;
+
+  margin-top: 0;
+}
+
+.card h3 {
+  color: #284b73;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+/* Dashboard */
+
+.dashboard-card {
+  background-color: #f8fafc;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  main {
+    width: 92%;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+}
